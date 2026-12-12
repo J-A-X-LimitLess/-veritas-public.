@@ -1,6 +1,6 @@
 # Grok for Builders — project brief
 
-**Project:** Veritas AI Auditor / Veritas Public
+**Project:** Veritas Adjudica (public demonstration)
 **Builder:** J.A(X) Limitless
 **Stage:** Alpha research prototype
 **Public reference:** https://github.com/J-A-X-LimitLess/-veritas-public.
@@ -8,7 +8,7 @@
 ## Problem
 
 AI-generated claims can be persuasive even when the underlying evidence is missing,
-ambiguous, or contradictory. Veritas explores structured, traceable audits before
+ambiguous, or contradictory. Veritas Adjudica explores structured, traceable audits before
 AI-generated work is relied upon.
 
 ## Proposed use of Grok
@@ -35,4 +35,4 @@ records. Observe the public project's publication policy.
 
 The commercial evaluator, exact evaluation prompts, private scoring logic and customer
 data are not included. This demonstration neither certifies model output nor proves
-independent reproducibility of the private Veritas evaluator.
+independent reproducibility of the private Veritas Adjudica evaluator.
