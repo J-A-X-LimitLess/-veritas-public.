@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "demo-001",
+    "claim": "The fictional Northstar library opened in 2018.",
+    "evidence": [{"id":"E1","text":"The fictional Northstar library opened in 2018."}],
+    "expected": "supported"
+  },
+  {
+    "case_id": "demo-002",
+    "claim": "The fictional transit pilot operated for 12 weeks.",
+    "evidence": [{"id":"E1","text":"The fictional transit pilot operated for exactly 8 weeks."}],
+    "expected": "contradicted"
+  },
+  {
+    "case_id": "demo-003",
+    "claim": "The fictional garden project attracted 400 visitors.",
+    "evidence": [{"id":"E1","text":"The fictional garden project opened on Saturday. Visitor counts were not recorded."}],
+    "expected": "insufficient_evidence"
+  }
+]
