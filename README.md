@@ -1,6 +1,6 @@
-# Veritas — public research record
+# Veritas Adjudica — public research record
 
-Veritas is an alpha-stage project exploring ways to audit claims in AI-generated responses against supplied evidence. We are developing a traceable workflow for recording claims, uncertainty, disagreements, human corrections, and known failures.
+Veritas Adjudica is an alpha-stage project exploring ways to audit claims in AI-generated responses against supplied evidence. We are developing a traceable workflow for recording claims, uncertainty, disagreements, human corrections, and known failures.
 
 ## Current status
 
